@@ -4,11 +4,11 @@
 
 3. Execute the following command to package the static files. The startup file is usually index.html. Of course, it may be other files. It depends on the front end.
     ```bash
-    pake ./AriaNg-1.3.6/index.html --name html-test --iter-copy-file
+    pake ./AriaNg-1.3.6/index.html --name html-test --use-local-file
     ```
     - `--name` is to set the package name. Generally speaking, there are certain standards. To put it simply, try to use English, or `-`, without spaces, and do not use capital letters in Linux.
 
-    - `--iter-copy-file` is a recursive copy, which will copy files at the same level and subdirectories of index.html
+    - `--use-local-file` is a recursive copy, which will copy files at the same level and subdirectories of index.html
 
 4. Then it will be packaged. After successful packaging, the final file will be generated in the current directory.
 
